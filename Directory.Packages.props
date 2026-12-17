@@ -37,7 +37,7 @@
     <!-- The TUnit adapter's tests run under TUnit itself; kept on the same version as TUnit.Core above. -->
     <PackageVersion Include="TUnit" Version="1.91.0" />
     <!-- ILSpy's engine: disassembles fixture assemblies so a failed IL comparison shows the differing methods. -->
-    <PackageVersion Include="ICSharpCode.Decompiler" Version="11.2.0.10050" />
+    <PackageVersion Include="ICSharpCode.Decompiler" Version="11.3.0.10298" />
   </ItemGroup>
 
 </Project>
